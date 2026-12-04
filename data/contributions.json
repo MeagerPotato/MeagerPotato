@@ -1,7 +1,7 @@
 {
  "username": "MeagerPotato",
  "source": "github",
- "fetched_at": "2026-12-03T07:06:58Z",
+ "fetched_at": "2026-12-04T07:52:05Z",
  "days": [
   {
    "date": "2025-11-30",
@@ -1371,7 +1371,7 @@
   {
    "date": "2026-08-30",
    "count": 105,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-08-31",
@@ -1421,7 +1421,7 @@
   {
    "date": "2026-09-09",
    "count": 81,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-09-10",
@@ -1471,7 +1471,7 @@
   {
    "date": "2026-09-19",
    "count": 136,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-09-20",
@@ -1581,7 +1581,7 @@
   {
    "date": "2026-10-11",
    "count": 113,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-10-12",
@@ -1596,12 +1596,12 @@
   {
    "date": "2026-10-14",
    "count": 133,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-10-15",
    "count": 154,
-   "level": 3
+   "level": 1
   },
   {
    "date": "2026-10-16",
@@ -1611,7 +1611,7 @@
   {
    "date": "2026-10-17",
    "count": 102,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-10-18",
@@ -1621,22 +1621,22 @@
   {
    "date": "2026-10-19",
    "count": 163,
-   "level": 3
+   "level": 1
   },
   {
    "date": "2026-10-20",
    "count": 207,
-   "level": 3
+   "level": 2
   },
   {
    "date": "2026-10-21",
    "count": 290,
-   "level": 4
+   "level": 2
   },
   {
    "date": "2026-10-22",
    "count": 100,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-10-23",
@@ -1666,17 +1666,17 @@
   {
    "date": "2026-10-28",
    "count": 85,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-10-29",
    "count": 312,
-   "level": 4
+   "level": 2
   },
   {
    "date": "2026-10-30",
    "count": 294,
-   "level": 4
+   "level": 2
   },
   {
    "date": "2026-10-31",
@@ -1686,7 +1686,7 @@
   {
    "date": "2026-11-01",
    "count": 143,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-11-02",
@@ -1706,7 +1706,7 @@
   {
    "date": "2026-11-05",
    "count": 135,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-11-06",
@@ -1726,22 +1726,22 @@
   {
    "date": "2026-11-09",
    "count": 106,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-11-10",
    "count": 90,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-11-11",
    "count": 133,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-11-12",
    "count": 128,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-11-13",
@@ -1756,32 +1756,32 @@
   {
    "date": "2026-11-15",
    "count": 193,
-   "level": 3
+   "level": 2
   },
   {
    "date": "2026-11-16",
    "count": 152,
-   "level": 3
+   "level": 1
   },
   {
    "date": "2026-11-17",
    "count": 120,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-11-18",
    "count": 221,
-   "level": 4
+   "level": 2
   },
   {
    "date": "2026-11-19",
    "count": 180,
-   "level": 3
+   "level": 2
   },
   {
    "date": "2026-11-20",
    "count": 96,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-11-21",
@@ -1796,57 +1796,62 @@
   {
    "date": "2026-11-23",
    "count": 132,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-11-24",
    "count": 261,
-   "level": 4
+   "level": 2
   },
   {
    "date": "2026-11-25",
-   "count": 112,
+   "count": 170,
    "level": 2
   },
   {
    "date": "2026-11-26",
-   "count": 152,
-   "level": 3
+   "count": 222,
+   "level": 2
   },
   {
    "date": "2026-11-27",
-   "count": 183,
-   "level": 3
+   "count": 324,
+   "level": 2
   },
   {
    "date": "2026-11-28",
-   "count": 179,
-   "level": 3
+   "count": 240,
+   "level": 2
   },
   {
    "date": "2026-11-29",
-   "count": 159,
-   "level": 3
+   "count": 227,
+   "level": 2
   },
   {
    "date": "2026-11-30",
-   "count": 85,
-   "level": 2
+   "count": 143,
+   "level": 1
   },
   {
    "date": "2026-12-01",
-   "count": 168,
-   "level": 3
+   "count": 250,
+   "level": 2
   },
   {
    "date": "2026-12-02",
-   "count": 99,
-   "level": 2
+   "count": 164,
+   "level": 1
   },
   {
    "date": "2026-12-03",
-   "count": 113,
-   "level": 2
+   "count": 660,
+   "level": 4
+  },
+  {
+   "date": "2026-12-04",
+   "count": 148,
+   "level": 1
   }
  ]
 }
