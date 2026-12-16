@@ -1,12 +1,12 @@
 {
  "username": "MeagerPotato",
- "fetched_at": "2026-12-16T05:54:24Z",
+ "fetched_at": "2026-12-16T17:08:39Z",
  "window_days": 90,
  "totals": {
   "repos": 8,
   "commits": 263,
-  "prs_merged": 90,
-  "prs_opened": 109
+  "prs_merged": 89,
+  "prs_opened": 108
  },
  "repos": [
   {
