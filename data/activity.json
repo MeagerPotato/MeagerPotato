@@ -1,10 +1,10 @@
 {
  "username": "MeagerPotato",
- "fetched_at": "2026-12-19T21:13:09Z",
+ "fetched_at": "2026-12-20T04:53:35Z",
  "window_days": 90,
  "totals": {
   "repos": 6,
-  "commits": 189,
+  "commits": 185,
   "prs_merged": 64,
   "prs_opened": 83
  },
@@ -34,7 +34,7 @@
    "blurb": "Allen's personal site, built as a small universe you can fly through: solar systems are passions, planets are projects, moons are\u2026",
    "language": "TypeScript",
    "stars": 0,
-   "commits": 87,
+   "commits": 83,
    "prs_opened": 50,
    "prs_merged": 41,
    "prs_open": 5,
