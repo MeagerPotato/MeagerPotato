@@ -1,12 +1,12 @@
 {
  "username": "MeagerPotato",
- "fetched_at": "2026-12-24T22:49:05Z",
+ "fetched_at": "2026-12-25T05:54:04Z",
  "window_days": 30,
  "totals": {
   "repos": 2,
-  "commits": 2,
-  "prs_merged": 1,
-  "prs_opened": 1
+  "commits": 3,
+  "prs_merged": 2,
+  "prs_opened": 2
  },
  "repos": [
   {
@@ -15,18 +15,23 @@
    "blurb": "Allen's personal site: a small galaxy of pixel art in real 3D.",
    "language": "TypeScript",
    "stars": 0,
-   "commits": 1,
-   "prs_opened": 1,
-   "prs_merged": 1,
+   "commits": 2,
+   "prs_opened": 2,
+   "prs_merged": 2,
    "prs_open": 0,
    "highlights": [
+    {
+     "title": "Take the outside link off DECLARE",
+     "kind": "merged",
+     "date": "2026-12-24"
+    },
     {
      "title": "Replace the site with a new pixel-art galaxy",
      "kind": "merged",
      "date": "2026-12-24"
     }
    ],
-   "last_active": "2026-12-24T22:43:06Z"
+   "last_active": "2026-12-24T23:19:03Z"
   },
   {
    "name": "animator",
