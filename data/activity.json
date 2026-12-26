@@ -1,12 +1,12 @@
 {
  "username": "MeagerPotato",
- "fetched_at": "2026-12-26T05:47:01Z",
- "window_days": 30,
+ "fetched_at": "2026-12-26T12:55:41Z",
+ "window_days": 90,
  "totals": {
-  "repos": 2,
-  "commits": 3,
-  "prs_merged": 2,
-  "prs_opened": 2
+  "repos": 4,
+  "commits": 114,
+  "prs_merged": 64,
+  "prs_opened": 82
  },
  "repos": [
   {
@@ -15,9 +15,9 @@
    "blurb": "Allen's personal site: a small galaxy of pixel art in real 3D.",
    "language": "TypeScript",
    "stars": 0,
-   "commits": 2,
-   "prs_opened": 2,
-   "prs_merged": 2,
+   "commits": 46,
+   "prs_opened": 50,
+   "prs_merged": 41,
    "prs_open": 0,
    "highlights": [
     {
@@ -29,6 +29,11 @@
      "title": "Replace the site with a new pixel-art galaxy",
      "kind": "merged",
      "date": "2026-12-24"
+    },
+    {
+     "title": "Add design skills for Claude Code: a house set and an exploration set",
+     "kind": "merged",
+     "date": "2026-10-14"
     }
    ],
    "last_active": "2026-12-24T23:19:03Z"
@@ -51,6 +56,64 @@
     }
    ],
    "last_active": "2026-11-26T07:01:33Z"
+  },
+  {
+   "name": "ilumina",
+   "url": "https://github.com/MeagerPotato/ilumina",
+   "blurb": "vexohacks",
+   "language": "Python",
+   "stars": 0,
+   "commits": 57,
+   "prs_opened": 24,
+   "prs_merged": 18,
+   "prs_open": 6,
+   "highlights": [
+    {
+     "title": "Camera picker: handle quick switches, busy and unplugged cameras",
+     "kind": "merged",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "Camera picker: switch to the GoPro on the hosted page",
+     "kind": "merged",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "ElevenLabs backup: read each turn whole, English only, no noise interruptions",
+     "kind": "merged",
+     "date": "2026-11-15"
+    }
+   ],
+   "last_active": "2026-11-15T05:35:42Z"
+  },
+  {
+   "name": "backburner",
+   "url": "https://github.com/MeagerPotato/backburner",
+   "blurb": "Backburner paces your Claude plan's weekly usage so you use all of it without getting locked out early.",
+   "language": "TypeScript",
+   "stars": 0,
+   "commits": 10,
+   "prs_opened": 8,
+   "prs_merged": 5,
+   "prs_open": 3,
+   "highlights": [
+    {
+     "title": "Run the queue on Codex too, connect other AI tools, and add one-line installers",
+     "kind": "open",
+     "date": "2026-10-28"
+    },
+    {
+     "title": "Let Claude manage Backburner from chat and Claude Code",
+     "kind": "open",
+     "date": "2026-10-28"
+    },
+    {
+     "title": "Quiet the Node 24 warning on Windows and fix the wizard's plugin line",
+     "kind": "open",
+     "date": "2026-10-28"
+    }
+   ],
+   "last_active": "2026-10-28T07:13:35Z"
   }
  ]
 }
