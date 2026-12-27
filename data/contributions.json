@@ -1,43 +1,8 @@
 {
  "username": "MeagerPotato",
  "source": "github",
- "fetched_at": "2026-12-26T21:44:52Z",
+ "fetched_at": "2026-12-27T05:38:07Z",
  "days": [
-  {
-   "date": "2025-12-21",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-22",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-23",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-24",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-25",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-26",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-27",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-12-28",
    "count": 0,
@@ -1855,8 +1820,13 @@
   },
   {
    "date": "2026-12-26",
-   "count": 87,
+   "count": 97,
    "level": 2
+  },
+  {
+   "date": "2026-12-27",
+   "count": 23,
+   "level": 1
   }
  ]
 }
