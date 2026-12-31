@@ -1,11 +1,11 @@
 {
  "username": "MeagerPotato",
- "fetched_at": "2026-12-30T23:35:08Z",
+ "fetched_at": "2026-12-31T06:11:13Z",
  "window_days": 90,
  "totals": {
   "repos": 4,
-  "commits": 81,
-  "prs_merged": 36,
+  "commits": 80,
+  "prs_merged": 35,
   "prs_opened": 52
  },
  "repos": [
@@ -15,9 +15,9 @@
    "blurb": "Allen's personal site: a small galaxy of pixel art in real 3D.",
    "language": "TypeScript",
    "stars": 0,
-   "commits": 13,
+   "commits": 12,
    "prs_opened": 20,
-   "prs_merged": 13,
+   "prs_merged": 12,
    "prs_open": 0,
    "highlights": [
     {
